@@ -1,16 +1,19 @@
-## Hi there 👋
+# Independent Software Developer & Technical Consultant
 
-<!--
-**CharlesClarkDev/CharlesClarkDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I have been developing, troubleshooting, and improving software and web-based systems since 1999. I focus on clearly scoped technical problems that need practical, dependable solutions.
 
-Here are some ideas to get you started:
+## Areas of Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Web application troubleshooting and bug fixes
+- API integrations and data-processing workflows
+- Scripts, utilities, and business automation
+- Deployment and configuration troubleshooting
+- Small features and reliability improvements
+
+## Working Approach
+
+I clarify the intended outcome, identify the primary blocker, communicate scope and timing clearly, and verify the completed work before delivery.
+
+## Portfolio
+
+Selected demonstration projects and technical case studies will be added here as they are completed.
