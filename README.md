@@ -16,4 +16,4 @@ I clarify the intended outcome, identify the primary blocker, communicate scope 
 
 ## Portfolio
 
-Selected demonstration projects and technical case studies will be added here as they are completed.
+Selected demonstration projects and technical case studies are pinned below. Each repository documents its scope, verification, and limitations.
